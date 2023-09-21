@@ -9,10 +9,16 @@ Welcome to the Examples wiki!
 | My column | Second coulmn| Third column |
 --- | --- | ---
 |Row 2 | A lot of informarion| Another bunch of information|
+| Example 1 | One more example | Final example |
+
 
 ## Another heading
 
-````
 Let's see
-![](https://www.pexels.com/photo/purple-daisybush-flower-36753/)
-![](https://www.freepik.com/free-photo/aesthetic-background-flower-vase_15665333.htm#query=aesthetic&position=17&from_view=keyword&track=sph)
+
+![](https://github.com/OlhaMatuts/Examples/blob/main/flower-purple-lical-blosso.jpg)
+
+### About links
+[My Facebook account](https://www.facebook.com/pogorelova.olya)
+
+[Olha.Matuts@gmail.com](mailto:Olha.Matuts@gmail.com)
