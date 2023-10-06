@@ -2,8 +2,10 @@
 
 #Table of contents
 
-1. [Paragraph 1](#Paragraph-1)
-2. [Paragraph 2](#Paragraph-2)
+1. [Heading 1](#Heading-1)
+2. [Heading 2](#Heading-2)
+3. [Heading 3](#Heading-3)
+4. [Another heading 4](#Another-heading)
 
 ## Heading 2
 O my God! I can use it!
