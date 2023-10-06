@@ -1,5 +1,10 @@
 # Heading 1
 
+#Table of contents
+
+1. [Paragraph 1](#Paragraph-1)
+2. [Paragraph 2](#Paragraph-2)
+
 ## Heading 2
 O my God! I can use it!
 ### Heading 3
@@ -15,6 +20,7 @@ Welcome to the Examples wiki!
 ## Another heading
 
 Let's see
+
 
 ![](https://github.com/OlhaMatuts/Examples/blob/main/flower-purple-lical-blosso.jpg)
 
