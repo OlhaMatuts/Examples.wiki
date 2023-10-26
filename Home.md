@@ -4,7 +4,7 @@
 2. [Heading 2](#Heading-2)
 3. [Heading 3](#Heading-3)
 4. [Another heading 4](#Another-heading)
-5. [About links] (#About-links)
+5. [About links](#About-links)
 
 # Heading 1
 
@@ -36,6 +36,7 @@ Welcome to the Examples wiki!
 
 ## Another heading
 > Some quotes
+
 Let's see
 
 
