@@ -9,6 +9,14 @@
 
 ## Heading 2
 O my God! I can use it!
+Let's put in my example some videos.
+
+<div align="left">
+<a href="https://www.youtube.com/watch?v=UY4P3-HEK7g&t=5s">
+<img src="https://www.youtube.com/vi/UY4P3-HEK7g&t=5s">
+</a>
+
+
 ### Heading 3
 
 Welcome to the Examples wiki!
