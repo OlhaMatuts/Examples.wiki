@@ -12,8 +12,8 @@ O my God! I can use it!
 Let's put in my example some videos.
 
 <div align="left">
-<a href="https://www.youtube.com/watch?v=UY4P3-HEK7g&t=5s">
-<img src="https://img.youtube.com/vi/UY4P3-HEK7g&t=5s/o.jpg" style="width:100%;">
+<a href="https://www.youtube.com/watch?v=9BjLoVL4SFg">
+<img src="https://img.youtube.com/vi/v=9BjLoVL4SFg/o.jpg" style="width:100%;">
 </a>
 </div>
 
